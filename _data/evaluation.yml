@@ -1,0 +1,3 @@
+# 活動実績は既存の events / publications_papers コレクションから集計する。
+# このファイルは旧版の手動実績データを置き換えるために残している。
+source: "Events / Publications"
