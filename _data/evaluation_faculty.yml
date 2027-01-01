@@ -1,0 +1,25 @@
+# 専任教員のみ。現行 _pages/members.md（2027-01-01）と照合。
+# start/end: YYYY-MM（当月を含む）。退職・異動時は end を追加。
+# 別名は完全一致（空白・大文字小文字・表記の正規化のみ）。
+# 一般的な名字のみ・イニシャルのみの別名を追加しないこと。
+faculty:
+  - id: asahara
+    name: "浅原正幸"
+    start: "2024-08"
+    aliases: ["浅原正幸", "Masayuki Asahara", "Asahara Masayuki", "Asahara, Masayuki"]
+  - id: yokoi
+    name: "横井祥"
+    start: "2025-01"
+    aliases: ["横井祥", "Sho Yokoi", "Yokoi Sho", "Yokoi, Sho", "Shō Yokoi"]
+  - id: isono
+    name: "磯野真之介"
+    start: "2025-04"
+    aliases: ["磯野真之介", "Shinnosuke Isono", "Isono Shinnosuke", "Isono, Shinnosuke"]
+  - id: zhao
+    name: "趙曌"
+    start: "2026-10"
+    aliases: ["趙曌", "赵曌", "Zhao Zhao"]
+  - id: sun
+    name: "孫静"
+    start: "2026-10"
+    aliases: ["孫静", "孙静", "Jing Sun", "Sun Jing", "Sun, Jing"]

@@ -1,0 +1,42 @@
+# 令和8年度教育研究組織改革分（組織整備）資料、成果に係るKPI及び工程表。
+# スライド2・8・9の掲載値。工程表の年次値と合計が一致する通算46件を採用。
+# 補足資料スライド5に48件の表記があるため、正式計画の変更時には再確認する。
+source: "令和8年度教育研究組織改革分（組織整備）の工程表"
+period: "2024年度〜2028年度"
+years:
+  - fy: 2024
+    papers: 6
+    collaboration: 6
+    events: 1
+    seminars: 2
+    students: 2
+  - fy: 2025
+    papers: 6
+    collaboration: 6
+    events: 1
+    seminars: 2
+    students: 2
+  - fy: 2026
+    papers: 10
+    collaboration: 6
+    events: 1
+    seminars: 2
+    students: 2
+  - fy: 2027
+    papers: 12
+    collaboration: 6
+    events: 1
+    seminars: 2
+    students: 2
+  - fy: 2028
+    papers: 12
+    collaboration: 6
+    events: 1
+    seminars: 2
+    students: 2
+total:
+  papers: 46
+  collaboration: 30
+  events: 5
+  seminars: 10
+  students: 10
